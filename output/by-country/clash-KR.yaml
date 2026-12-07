@@ -12,12 +12,12 @@ proxies:
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇰🇷 韩国 (South Korea) 02 - xiaohe
-  server: 49.254.204.133
-  port: 1774
+  server: 13.124.183.182
+  port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 1234!@#$
+  password: amazonskr05
 - name: 🇰🇷 韩国 (South Korea) 03 - xiaohe
   server: 129.154.61.196
   port: 800
@@ -27,20 +27,19 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 04 - xiaohe
-  server: 152.70.237.123
-  port: 2053
+  server: 49.254.204.133
+  port: 1774
   udp: true
-  type: hysteria2
-  password: maintell
-  sni: 152.70.237.123
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
 - name: 🇰🇷 韩国 (South Korea) 05 - xiaohe
   server: 132.226.226.189
   port: 50160
   udp: true
   type: hysteria2
   password: 1671a252e2a97dc2bda4e515475931da
-  sni: www.bing.com
+  sni: 132.226.226.189
   skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 06 - xiaohe
   server: 152.69.226.63
@@ -51,8 +50,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 07 - xiaohe
   server: 151.245.106.49
   port: 2053
@@ -64,23 +61,16 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇰🇷 韩国 (South Korea) 08 - xiaohe
-  server: 13.124.183.182
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇰🇷 韩国 (South Korea) 09 - xiaohe
   server: 152.67.200.82
   port: 50160
   udp: true
   type: hysteria2
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: google.com
+  sni: www.bing.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 10 - xiaohe
+- name: 🇰🇷 韩国 (South Korea) 09 - xiaohe
   server: 140.245.78.119
   port: 8443
   udp: true
@@ -89,12 +79,20 @@ proxies:
   tls: true
   servername: senflarelink-node-4ov84o.pages.dev
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /flow=
+    path: /
     headers:
       Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇰🇷 韩国 (South Korea) 10 - xiaohe
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: 152.70.237.123
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 (South Korea) 11 - xiaohe
   server: 8.220.198.29
   port: 443
@@ -107,7 +105,14 @@ proxies:
     public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
     short-id: ad9e6079
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 12 - xiaohe
+  server: 203.236.144.48
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: NekoClaudeKorean2026!
 proxy-groups:
 - name: PROXIES
   type: select
@@ -124,6 +129,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 09 - xiaohe
   - 🇰🇷 韩国 (South Korea) 10 - xiaohe
   - 🇰🇷 韩国 (South Korea) 11 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -140,5 +146,6 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 09 - xiaohe
   - 🇰🇷 韩国 (South Korea) 10 - xiaohe
   - 🇰🇷 韩国 (South Korea) 11 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 12 - xiaohe
 rules:
 - MATCH,PROXIES
