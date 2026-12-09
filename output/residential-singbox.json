@@ -26,22 +26,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 日本 (Japan) 02 (移动家宽) - xiaohe",
-      "server": "jpsb03.xn--9kqp42aims.top",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - xiaohe",
+      "server": "186.244.245.117",
       "server_port": 443,
-      "uuid": "5156b999-b946-4d6f-a17f-91df2d1101dc",
+      "uuid": "996e64f3-33f4-4cf1-8c0b-34221c2660a2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "osxapps.itunes.apple.com",
+        "server_name": "gateway.icloud.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "nxRLsmUNVvP8Vzmt19f_w1PeJ-9_iG_pHecDWxW8DxU",
-          "short_id": "60eebf51"
+          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
+          "short_id": "c5265be9bcd5c30c"
         }
       }
     },
@@ -51,7 +51,7 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 02 (移动家宽) - xiaohe"
+        "🇺🇸 美国 (United States) 02 (家宽) - xiaohe"
       ]
     },
     {
@@ -59,7 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaohe",
-        "🇯🇵 日本 (Japan) 02 (移动家宽) - xiaohe"
+        "🇺🇸 美国 (United States) 02 (家宽) - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
