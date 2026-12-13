@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: 196.198.111.205
+  server: 196.198.111.197
   port: 8443
   udp: true
   type: vless
@@ -31,7 +31,7 @@ proxies:
     headers:
       Host: ''
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 185.193.30.94
+  server: 216.24.57.1
   port: 2095
   udp: true
   type: vless
