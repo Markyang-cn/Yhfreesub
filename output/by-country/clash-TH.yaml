@@ -56,7 +56,7 @@ proxies:
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 06 - xiaohe
-  server: aisplay.ais.co.th
+  server: leviko-tr3871.shopingggg.ir
   port: 80
   udp: true
   type: vless
