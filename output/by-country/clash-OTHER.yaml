@@ -21,7 +21,7 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
 - name: 🌐 其他地区 (Other) 02 - xiaohe
-  server: 104.21.80.180
+  server: cf.0sm.com
   port: 443
   udp: true
   type: vmess
