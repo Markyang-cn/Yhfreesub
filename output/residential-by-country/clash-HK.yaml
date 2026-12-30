@@ -18,18 +18,18 @@ proxies:
     headers:
       Host: www.bing.com
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: 103.41.7.33
-  port: 2298
+  server: 42.200.230.114
+  port: 443
   udp: true
   type: vless
-  uuid: 47e5a966-f2a3-4dd2-a335-77e581bb3bfe
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: vg3cqgYLLla-tIFMqeLoGn5p4b5POmS4x5sPSBToHE8
-    short-id: ded48887dd6ed070
-  servername: www.apple.com
-  client-fingerprint: firefox
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
